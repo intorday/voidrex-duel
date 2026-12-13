@@ -1,0 +1,17 @@
+{
+  "name": "voidrex-duel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "墟龙纪联机决斗服务端：房间 + WebRTC 信令 + 中继兜底",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.2"
+  }
+}
